@@ -10,7 +10,7 @@ model_dir = "~/models/Ornith-1.5-122B-MLX-4bit"
 model_dir = "~/models/Ornith-1.5-122B-MLX-8bit"
 
 [engine]
-tensorfold_src = "~/github/TensorFold"            # a clone of github.com/BobClawblaw/TensorFold holding tensorfold_sha
+tensorfold_src = "~/github/TensorFold"            # a clone of github.com/cantkow/TensorFold holding tensorfold_sha
 tensorfold_sha = "3b77807c3b36cb837de92d08d804e844cb6e883b"                      # tag ornith-3b77807c3: PRs #1125 + #1799 (README.md)
 zig = "zig"
 

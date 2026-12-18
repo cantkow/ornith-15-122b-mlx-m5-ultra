@@ -16,12 +16,12 @@ windows are not supported.
 The engine is TensorFold [PR #1125](https://github.com/ashhart/TensorFold/pull/1125), the 27B family taught the routed
 block, plus [PR #1799](https://github.com/ashhart/TensorFold/pull/1799) (stacked on it: the experts' prompt sort as one
 threadgroup instead of one thread), at the commit `local.example.toml` names (`3b77807c3`, branch `ornith-route-count`
-of [BobClawblaw/TensorFold](https://github.com/BobClawblaw/TensorFold), also tagged `ornith-3b77807c3`);
+of [cantkow/TensorFold](https://github.com/cantkow/TensorFold), also tagged `ornith-3b77807c3`);
 `python3 -m mac build` builds it.
 [PLAN.md](PLAN.md) is the work log.
 
 Faster variants (wider prompt chunks, our own conversion) live on the
-[`optimizations`](https://github.com/BobClawblaw/ornith-15-122b-mlx-m5-ultra/tree/optimizations) branch. They are
+[`optimizations`](https://github.com/cantkow/ornith-15-122b-mlx-m5-ultra/tree/optimizations) branch. They are
 not this recipe's default.
 
 ## Measured on this Mac
@@ -187,7 +187,7 @@ the router and the shared-expert gate), at the speed and cache cost above.
 ## Quick start
 
 ```bash
-git clone https://github.com/BobClawblaw/ornith-15-122b-mlx-m5-ultra && cd ornith-15-122b-mlx-m5-ultra
+git clone https://github.com/cantkow/ornith-15-122b-mlx-m5-ultra && cd ornith-15-122b-mlx-m5-ultra
 cp local.example.toml local.toml                       # this Mac's paths, the TensorFold checkout and commit
 python3 -m mac build                                   # the engine, libtfgrammar and libjpeg-turbo under ~/.cache/ornith-15-122b
 python3 -m mac download                                # the publisher's checkpoint (70 GB; 122 GB with weights = "8bit") and the drafter
